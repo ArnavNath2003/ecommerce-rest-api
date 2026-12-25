@@ -1,0 +1,132 @@
+{
+  "name": "Leaf & Ledger",
+  "tagline": "Plants and desk goods for calmer workspaces.",
+  "about": "Leaf & Ledger is an invented shop made for a portfolio project. Products, prices, ratings and orders are sample data, and checkout takes no real payment.",
+  "demoNotice": "Demo store: products, prices and ratings are sample data. No real orders or payments.",
+  "currency": {
+    "code": "INR",
+    "symbol": "₹",
+    "locale": "en-IN"
+  },
+  "font": {
+    "family": "Plus Jakarta Sans",
+    "fallback": "system-ui, -apple-system, Segoe UI, Roboto, sans-serif",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+  },
+  "colors": {
+    "primary": "#1F4D3A",
+    "primaryDark": "#163829",
+    "primarySoft": "#DDE6D8",
+    "accent": "#C8643C",
+    "accentDark": "#A64F2C",
+    "cream": "#F6F1E7",
+    "sand": "#E9DFCB",
+    "white": "#FFFFFF",
+    "ink": "#1C211E",
+    "muted": "#5F6B63",
+    "line": "#DAD3C3",
+    "success": "#2E7D4F",
+    "warning": "#B7791F",
+    "danger": "#B3261E"
+  },
+  "radius": {
+    "card": 16,
+    "control": 10,
+    "pill": 999
+  },
+  "rules": {
+    "freeShippingOver": 999,
+    "shippingFee": 79,
+    "coupons": [
+      {
+        "code": "WELCOME10",
+        "type": "percent",
+        "value": 10,
+        "description": "10% off any order (demo coupon)"
+      }
+    ],
+    "maxQuantityPerItem": 10,
+    "lowStockAt": 5,
+    "orderStatuses": [
+      "placed",
+      "packed",
+      "shipped",
+      "delivered",
+      "cancelled"
+    ],
+    "statusTransitions": {
+      "placed": [
+        "packed",
+        "cancelled"
+      ],
+      "packed": [
+        "shipped",
+        "cancelled"
+      ],
+      "shipped": [
+        "delivered"
+      ],
+      "delivered": [],
+      "cancelled": []
+    },
+    "roles": {
+      "customer": "shops, sees own orders",
+      "support": "reads all orders and customers, changes nothing",
+      "manager": "support rights + changes order status, adds and edits products and stock",
+      "admin": "manager rights + deletes products, sees and changes staff roles"
+    }
+  },
+  "demoUsers": [
+    {
+      "name": "Aditi Rao",
+      "email": "admin@leafledger.example",
+      "password": "Admin@123",
+      "role": "admin"
+    },
+    {
+      "name": "Kabir Mehta",
+      "email": "manager@leafledger.example",
+      "password": "Manager@123",
+      "role": "manager"
+    },
+    {
+      "name": "Neha Iyer",
+      "email": "support@leafledger.example",
+      "password": "Support@123",
+      "role": "support"
+    },
+    {
+      "name": "Asha Verma",
+      "email": "asha@leafledger.example",
+      "password": "Customer@123",
+      "role": "customer"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "plants",
+      "name": "Plants",
+      "blurb": "Easy-care greens for desks and shelves."
+    },
+    {
+      "slug": "pots-planters",
+      "name": "Pots & Planters",
+      "blurb": "Homes for your plants, in clay, ceramic and wood."
+    },
+    {
+      "slug": "desk",
+      "name": "Desk",
+      "blurb": "Lamps, mats and organisers for a tidy workspace."
+    },
+    {
+      "slug": "stationery",
+      "name": "Stationery",
+      "blurb": "Notebooks, planners and pens that are nice to use."
+    },
+    {
+      "slug": "mugs-bottles",
+      "name": "Mugs & Bottles",
+      "blurb": "For the tea, coffee and water that keep you going."
+    }
+  ]
+}

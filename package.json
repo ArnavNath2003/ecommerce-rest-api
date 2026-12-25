@@ -1,0 +1,61 @@
+{
+  "name": "ecommerce-rest-api",
+  "version": "1.0.0",
+  "description": "REST API for Leaf & Ledger, an invented demo shop: catalogue, cart, orders with safe stock handling, and role-based staff endpoints. Express, MongoDB (Mongoose) and JWT.",
+  "author": "Arnav Nath",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ArnavNath2003/ecommerce-rest-api.git"
+  },
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "dev:memory": "node scripts/dev-memory.js",
+    "seed": "node scripts/seed.js",
+    "build": "node scripts/build.js",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "preferGlobalPath": false
+    }
+  },
+  "overrides": {
+    "flat-cache": "6.1.23",
+    "cacheable": "2.5.0",
+    "@cacheable/memory": "2.2.0",
+    "@cacheable/utils": "2.5.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "morgan": "^1.12.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^4.1.12",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "mongodb-memory-server": "^12.1.0",
+    "prettier": "^3.10.3",
+    "supertest": "^7.3.2",
+    "vitest": "^4.1.12"
+  }
+}

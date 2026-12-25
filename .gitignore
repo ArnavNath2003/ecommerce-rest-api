@@ -1,0 +1,22 @@
+node_modules/
+
+# Build and test output
+coverage/
+dist/
+.eslintcache
+
+# Local settings. .env.example is the template that is committed.
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

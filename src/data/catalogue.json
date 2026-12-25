@@ -1,0 +1,951 @@
+[
+  {
+    "id": "p01",
+    "slug": "snake-plant",
+    "name": "Snake Plant",
+    "category": "plants",
+    "price": 549,
+    "compareAtPrice": 649,
+    "badge": "Bestseller",
+    "rating": 4.7,
+    "ratingCount": 212,
+    "stock": 34,
+    "shortDescription": "Tall, tough and happy in low light.",
+    "description": "The snake plant is the easiest desk companion there is. It tolerates low light and missed waterings, and its upright leaves take almost no space.",
+    "features": [
+      "Water every 2 to 3 weeks",
+      "Low to bright indirect light",
+      "Comes in a 5-inch terracotta pot"
+    ],
+    "specs": {
+      "Height": "35 to 45 cm",
+      "Pot": "Terracotta, 5 inch",
+      "Care level": "Very easy"
+    },
+    "tags": [
+      "low-light",
+      "beginner"
+    ],
+    "art": {
+      "kind": "plant-snake",
+      "colors": {
+        "bg": "#E4EDE0",
+        "a": "#2F6B4F",
+        "b": "#4C8C63",
+        "c": "#C8643C",
+        "d": "#A64F2C",
+        "e": "#CFE3B4"
+      }
+    },
+    "createdAt": "2026-06-12"
+  },
+  {
+    "id": "p02",
+    "slug": "monstera-deliciosa",
+    "name": "Monstera Deliciosa",
+    "category": "plants",
+    "price": 899,
+    "compareAtPrice": null,
+    "badge": "New",
+    "rating": 4.6,
+    "ratingCount": 148,
+    "stock": 12,
+    "shortDescription": "Big split leaves for a bright corner.",
+    "description": "A young monstera with its first split leaves. Give it a bright spot away from harsh sun and it will put out a new leaf every few weeks in summer.",
+    "features": [
+      "Water when the top soil is dry",
+      "Bright indirect light",
+      "Ceramic pot with drainage"
+    ],
+    "specs": {
+      "Height": "40 to 50 cm",
+      "Pot": "Ceramic, 6 inch",
+      "Care level": "Easy"
+    },
+    "tags": [
+      "statement",
+      "bright-light"
+    ],
+    "art": {
+      "kind": "plant-monstera",
+      "colors": {
+        "bg": "#E7EFE2",
+        "a": "#2B6A4A",
+        "b": "#3F8A5C",
+        "c": "#D8D2C4",
+        "d": "#B8B09C",
+        "e": "#F2C879"
+      }
+    },
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "p03",
+    "slug": "jade-succulent-bowl",
+    "name": "Jade Succulent Bowl",
+    "category": "plants",
+    "price": 399,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.5,
+    "ratingCount": 96,
+    "stock": 41,
+    "shortDescription": "A rosette succulent in a shallow bowl.",
+    "description": "A compact jade rosette planted in a shallow stoneware bowl. It likes a sunny windowsill and very little water.",
+    "features": [
+      "Water every 3 weeks",
+      "Needs a few hours of sun",
+      "Stoneware bowl included"
+    ],
+    "specs": {
+      "Width": "14 cm",
+      "Pot": "Stoneware bowl",
+      "Care level": "Very easy"
+    },
+    "tags": [
+      "small",
+      "sunny"
+    ],
+    "art": {
+      "kind": "plant-succulent",
+      "colors": {
+        "bg": "#EEF0DD",
+        "a": "#5E9C6B",
+        "b": "#7DB383",
+        "c": "#E8E2D2",
+        "d": "#C9C1AC",
+        "e": "#B7D8A8"
+      }
+    },
+    "createdAt": "2026-07-03"
+  },
+  {
+    "id": "p04",
+    "slug": "desert-cactus",
+    "name": "Desert Cactus",
+    "category": "plants",
+    "price": 349,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.4,
+    "ratingCount": 73,
+    "stock": 3,
+    "shortDescription": "A cheerful cactus that asks for almost nothing.",
+    "description": "A slow-growing desert cactus with a small bloom. Put it in your sunniest spot and water it once a month.",
+    "features": [
+      "Water once a month",
+      "Full sun",
+      "Terracotta pot included"
+    ],
+    "specs": {
+      "Height": "18 to 22 cm",
+      "Pot": "Terracotta, 4 inch",
+      "Care level": "Very easy"
+    },
+    "tags": [
+      "small",
+      "sunny",
+      "beginner"
+    ],
+    "art": {
+      "kind": "plant-cactus",
+      "colors": {
+        "bg": "#F3E9D6",
+        "a": "#3F8259",
+        "b": "#57A06F",
+        "c": "#C8643C",
+        "d": "#A64F2C",
+        "e": "#E8739A"
+      }
+    },
+    "createdAt": "2026-05-22"
+  },
+  {
+    "id": "p05",
+    "slug": "trailing-money-plant",
+    "name": "Trailing Money Plant",
+    "category": "plants",
+    "price": 479,
+    "compareAtPrice": null,
+    "badge": "Bestseller",
+    "rating": 4.8,
+    "ratingCount": 305,
+    "stock": 27,
+    "shortDescription": "Fast-growing vines in a hanging pot.",
+    "description": "A money plant that trails happily from a shelf or a hook. It grows quickly, forgives neglect and is easy to share by cuttings.",
+    "features": [
+      "Water once a week",
+      "Low to bright indirect light",
+      "Hanging pot and cord included"
+    ],
+    "specs": {
+      "Trail length": "30 to 40 cm",
+      "Pot": "Ceramic hanging pot",
+      "Care level": "Very easy"
+    },
+    "tags": [
+      "hanging",
+      "low-light",
+      "beginner"
+    ],
+    "art": {
+      "kind": "plant-hanging",
+      "colors": {
+        "bg": "#E3ECE6",
+        "a": "#2F7A54",
+        "b": "#5BAA72",
+        "c": "#F4F0E6",
+        "d": "#8A6B4A",
+        "e": "#CFE3B4"
+      }
+    },
+    "createdAt": "2026-04-18"
+  },
+  {
+    "id": "p06",
+    "slug": "peace-lily",
+    "name": "Peace Lily",
+    "category": "plants",
+    "price": 629,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.3,
+    "ratingCount": 64,
+    "stock": 0,
+    "shortDescription": "Glossy leaves that tell you when they are thirsty.",
+    "description": "The peace lily droops a little when it needs water and perks up within hours of a drink, which makes it a forgiving plant to learn with.",
+    "features": [
+      "Water when the leaves droop",
+      "Shade to indirect light",
+      "Ceramic pot included"
+    ],
+    "specs": {
+      "Height": "30 to 40 cm",
+      "Pot": "Ceramic, 5 inch",
+      "Care level": "Easy"
+    },
+    "tags": [
+      "low-light"
+    ],
+    "art": {
+      "kind": "plant-lily",
+      "colors": {
+        "bg": "#DCE8E0",
+        "a": "#1F5C40",
+        "b": "#2F7D57",
+        "c": "#F6F1E7",
+        "d": "#CFC6B2",
+        "e": "#FFFFFF"
+      }
+    },
+    "createdAt": "2026-03-09"
+  },
+  {
+    "id": "p07",
+    "slug": "classic-terracotta-pot",
+    "name": "Classic Terracotta Pot",
+    "category": "pots-planters",
+    "price": 249,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.6,
+    "ratingCount": 187,
+    "stock": 58,
+    "shortDescription": "The breathable clay pot plants love.",
+    "description": "Unglazed terracotta lets soil dry evenly, which protects roots from overwatering. This is the pot we use for most of our own plants.",
+    "features": [
+      "Drainage hole",
+      "Unglazed, breathable clay",
+      "Fits a 5-inch nursery pot"
+    ],
+    "specs": {
+      "Diameter": "15 cm",
+      "Height": "14 cm",
+      "Material": "Terracotta"
+    },
+    "tags": [
+      "clay"
+    ],
+    "art": {
+      "kind": "pot",
+      "colors": {
+        "bg": "#F4E6DA",
+        "a": "#C8643C",
+        "b": "#B0552F",
+        "c": "#C8643C",
+        "d": "#7A3A20",
+        "e": "#E9A27F"
+      }
+    },
+    "createdAt": "2026-02-14"
+  },
+  {
+    "id": "p08",
+    "slug": "glazed-ceramic-pot",
+    "name": "Glazed Ceramic Pot",
+    "category": "pots-planters",
+    "price": 449,
+    "compareAtPrice": 549,
+    "badge": null,
+    "rating": 4.5,
+    "ratingCount": 91,
+    "stock": 22,
+    "shortDescription": "A deep blue glaze with a matte finish.",
+    "description": "A wheel-thrown ceramic pot with a deep blue matte glaze. The inside is sealed, so it holds moisture a little longer than clay.",
+    "features": [
+      "Drainage hole and saucer",
+      "Matte glaze",
+      "Fits a 5-inch nursery pot"
+    ],
+    "specs": {
+      "Diameter": "16 cm",
+      "Height": "15 cm",
+      "Material": "Glazed ceramic"
+    },
+    "tags": [
+      "ceramic"
+    ],
+    "art": {
+      "kind": "pot",
+      "colors": {
+        "bg": "#E2EAF0",
+        "a": "#3F6C8C",
+        "b": "#2F5672",
+        "c": "#3F6C8C",
+        "d": "#1F3B50",
+        "e": "#9DBAD0"
+      }
+    },
+    "createdAt": "2026-08-30"
+  },
+  {
+    "id": "p09",
+    "slug": "oak-planter-stand",
+    "name": "Oak Planter Stand",
+    "category": "pots-planters",
+    "price": 1299,
+    "compareAtPrice": null,
+    "badge": "New",
+    "rating": 4.7,
+    "ratingCount": 58,
+    "stock": 9,
+    "shortDescription": "Lifts a pot off the floor on three oak legs.",
+    "description": "A ceramic bowl planter on a solid oak stand. It raises a medium plant to window height and keeps the floor underneath dry.",
+    "features": [
+      "Solid oak legs",
+      "Removable ceramic bowl",
+      "Holds pots up to 20 cm"
+    ],
+    "specs": {
+      "Height": "42 cm",
+      "Bowl diameter": "22 cm",
+      "Material": "Oak and ceramic"
+    },
+    "tags": [
+      "wood",
+      "statement"
+    ],
+    "art": {
+      "kind": "planter-stand",
+      "colors": {
+        "bg": "#EFE8DA",
+        "a": "#F4F0E6",
+        "b": "#DAD3C3",
+        "c": "#F4F0E6",
+        "d": "#9A6B3F",
+        "e": "#C8643C"
+      }
+    },
+    "createdAt": "2026-12-02"
+  },
+  {
+    "id": "p10",
+    "slug": "macrame-hanging-planter",
+    "name": "Macrame Hanging Planter",
+    "category": "pots-planters",
+    "price": 399,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.4,
+    "ratingCount": 77,
+    "stock": 17,
+    "shortDescription": "Hand-knotted cotton cord with a ceramic pot.",
+    "description": "A cotton macrame hanger with a small ceramic pot. It is shown planted, but arrives empty and ready for your own trailing plant.",
+    "features": [
+      "Cotton cord, 90 cm drop",
+      "Ceramic pot included",
+      "Ceiling hook included"
+    ],
+    "specs": {
+      "Drop": "90 cm",
+      "Pot diameter": "13 cm",
+      "Material": "Cotton and ceramic"
+    },
+    "tags": [
+      "hanging"
+    ],
+    "art": {
+      "kind": "plant-hanging",
+      "colors": {
+        "bg": "#F1EBDD",
+        "a": "#7DA27A",
+        "b": "#9BBE93",
+        "c": "#E7DCC6",
+        "d": "#B79B6E",
+        "e": "#CFE3B4"
+      }
+    },
+    "createdAt": "2026-07-21"
+  },
+  {
+    "id": "p11",
+    "slug": "mini-pot-set-of-3",
+    "name": "Mini Pot Set of 3",
+    "category": "pots-planters",
+    "price": 599,
+    "compareAtPrice": 699,
+    "badge": null,
+    "rating": 4.6,
+    "ratingCount": 133,
+    "stock": 31,
+    "shortDescription": "Three small pots in clay, mustard and sage.",
+    "description": "Three small pots sized for succulents, cuttings and herbs. The colours are chosen to sit well together on one shelf.",
+    "features": [
+      "Set of three",
+      "Drainage holes",
+      "Fits 3-inch nursery pots"
+    ],
+    "specs": {
+      "Diameter": "9 cm each",
+      "Height": "8 cm each",
+      "Material": "Terracotta and glaze"
+    },
+    "tags": [
+      "set",
+      "small"
+    ],
+    "art": {
+      "kind": "pot-set",
+      "colors": {
+        "bg": "#F2ECE0",
+        "a": "#C8643C",
+        "b": "#8A4A2C",
+        "c": "#D9B26F",
+        "d": "#B08A44",
+        "e": "#7E9C86"
+      }
+    },
+    "createdAt": "2026-10-05"
+  },
+  {
+    "id": "p12",
+    "slug": "arc-desk-lamp",
+    "name": "Arc Desk Lamp",
+    "category": "desk",
+    "price": 1899,
+    "compareAtPrice": 2299,
+    "badge": "Bestseller",
+    "rating": 4.7,
+    "ratingCount": 119,
+    "stock": 14,
+    "shortDescription": "Warm light on an adjustable arm.",
+    "description": "A steel desk lamp with a two-joint arm and a warm 2700K bulb. The shade turns, so you can light your notebook without lighting your screen.",
+    "features": [
+      "Adjustable two-joint arm",
+      "Warm 2700K LED bulb included",
+      "1.8 m braided cable"
+    ],
+    "specs": {
+      "Height": "48 cm",
+      "Power": "7 W LED",
+      "Material": "Powder-coated steel"
+    },
+    "tags": [
+      "lighting"
+    ],
+    "art": {
+      "kind": "lamp",
+      "colors": {
+        "bg": "#F0EBDD",
+        "a": "#1F4D3A",
+        "b": "#163829",
+        "c": "#1F4D3A",
+        "d": "#2B2F2D",
+        "e": "#F7D37A"
+      }
+    },
+    "createdAt": "2026-06-28"
+  },
+  {
+    "id": "p13",
+    "slug": "task-lamp-terracotta",
+    "name": "Task Lamp Terracotta",
+    "category": "desk",
+    "price": 1699,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.5,
+    "ratingCount": 52,
+    "stock": 6,
+    "shortDescription": "The same warm lamp in burnt orange.",
+    "description": "Our task lamp in a terracotta finish. Same adjustable arm and warm light, with a colour that brightens a plain desk.",
+    "features": [
+      "Adjustable arm",
+      "Warm 2700K LED bulb included",
+      "Weighted base"
+    ],
+    "specs": {
+      "Height": "46 cm",
+      "Power": "7 W LED",
+      "Material": "Powder-coated steel"
+    },
+    "tags": [
+      "lighting"
+    ],
+    "art": {
+      "kind": "lamp",
+      "colors": {
+        "bg": "#F6E9DF",
+        "a": "#C8643C",
+        "b": "#A64F2C",
+        "c": "#C8643C",
+        "d": "#3A3F3C",
+        "e": "#F7D37A"
+      }
+    },
+    "createdAt": "2026-09-16"
+  },
+  {
+    "id": "p14",
+    "slug": "bamboo-desk-organiser",
+    "name": "Bamboo Desk Organiser",
+    "category": "desk",
+    "price": 799,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.6,
+    "ratingCount": 164,
+    "stock": 26,
+    "shortDescription": "One place for pens, scissors and loose bits.",
+    "description": "A two-level bamboo organiser with a tall section for pens and a low tray for clips and cables. It keeps the small things in one place.",
+    "features": [
+      "Two compartments and a front tray",
+      "Sustainably grown bamboo",
+      "Felt feet protect the desk"
+    ],
+    "specs": {
+      "Width": "16 cm",
+      "Height": "13 cm",
+      "Material": "Bamboo"
+    },
+    "tags": [
+      "storage",
+      "wood"
+    ],
+    "art": {
+      "kind": "organiser",
+      "colors": {
+        "bg": "#EDE7D8",
+        "a": "#D9B98A",
+        "b": "#C49F6A",
+        "c": "#1F4D3A",
+        "d": "#2B2F2D",
+        "e": "#C8643C"
+      }
+    },
+    "createdAt": "2026-05-05"
+  },
+  {
+    "id": "p15",
+    "slug": "felt-desk-mat",
+    "name": "Felt Desk Mat",
+    "category": "desk",
+    "price": 999,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.5,
+    "ratingCount": 201,
+    "stock": 38,
+    "shortDescription": "A soft grey surface for keyboard and mouse.",
+    "description": "A wool-blend felt mat that quiets your keyboard, protects the desk and gives the mouse a smooth surface.",
+    "features": [
+      "80 x 35 cm",
+      "Non-slip cork backing",
+      "Wool-blend felt"
+    ],
+    "specs": {
+      "Size": "80 x 35 cm",
+      "Thickness": "4 mm",
+      "Material": "Wool-blend felt"
+    },
+    "tags": [
+      "desk-surface"
+    ],
+    "art": {
+      "kind": "desk-mat",
+      "colors": {
+        "bg": "#E6E9E4",
+        "a": "#5F6B63",
+        "b": "#8A948C",
+        "c": "#5F6B63",
+        "d": "#2B2F2D",
+        "e": "#C8643C"
+      }
+    },
+    "createdAt": "2026-04-02"
+  },
+  {
+    "id": "p16",
+    "slug": "cork-desk-mat",
+    "name": "Cork Desk Mat",
+    "category": "desk",
+    "price": 899,
+    "compareAtPrice": 1099,
+    "badge": null,
+    "rating": 4.4,
+    "ratingCount": 88,
+    "stock": 19,
+    "shortDescription": "Natural cork that is warm under the wrists.",
+    "description": "A natural cork mat with a stitched edge. Cork is warm to the touch, resists stains and looks better as it ages.",
+    "features": [
+      "80 x 35 cm",
+      "Stitched edge",
+      "Water-resistant finish"
+    ],
+    "specs": {
+      "Size": "80 x 35 cm",
+      "Thickness": "3 mm",
+      "Material": "Cork"
+    },
+    "tags": [
+      "desk-surface",
+      "natural"
+    ],
+    "art": {
+      "kind": "desk-mat",
+      "colors": {
+        "bg": "#F2E8D8",
+        "a": "#C9A070",
+        "b": "#A87F50",
+        "c": "#C9A070",
+        "d": "#3A3F3C",
+        "e": "#1F4D3A"
+      }
+    },
+    "createdAt": "2026-08-11"
+  },
+  {
+    "id": "p17",
+    "slug": "walnut-pen-tray",
+    "name": "Walnut Pen Tray",
+    "category": "desk",
+    "price": 649,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.3,
+    "ratingCount": 41,
+    "stock": 4,
+    "shortDescription": "A low tray that keeps three pens in reach.",
+    "description": "A solid walnut tray with a shallow groove for pens and pencils. It comes with three of our gel pens.",
+    "features": [
+      "Solid walnut",
+      "Three gel pens included",
+      "Oil finish"
+    ],
+    "specs": {
+      "Length": "24 cm",
+      "Width": "8 cm",
+      "Material": "Walnut"
+    },
+    "tags": [
+      "storage",
+      "wood"
+    ],
+    "art": {
+      "kind": "pen-set",
+      "colors": {
+        "bg": "#EEE6D8",
+        "a": "#7A5236",
+        "b": "#1F4D3A",
+        "c": "#C8643C",
+        "d": "#2B2F2D",
+        "e": "#D9B26F"
+      }
+    },
+    "createdAt": "2026-10-27"
+  },
+  {
+    "id": "p18",
+    "slug": "dot-grid-notebook",
+    "name": "Dot Grid Notebook",
+    "category": "stationery",
+    "price": 399,
+    "compareAtPrice": null,
+    "badge": "Bestseller",
+    "rating": 4.8,
+    "ratingCount": 342,
+    "stock": 60,
+    "shortDescription": "A5, 160 pages, lies flat.",
+    "description": "A thread-bound A5 notebook with a dot grid that guides writing and sketching without getting in the way. It opens flat on the desk.",
+    "features": [
+      "160 pages of 100 gsm paper",
+      "Thread-bound, lies flat",
+      "Elastic closure and ribbon"
+    ],
+    "specs": {
+      "Size": "A5",
+      "Pages": "160",
+      "Paper": "100 gsm, dot grid"
+    },
+    "tags": [
+      "paper"
+    ],
+    "art": {
+      "kind": "notebook",
+      "colors": {
+        "bg": "#E5ECE3",
+        "a": "#1F4D3A",
+        "b": "#163829",
+        "c": "#1F4D3A",
+        "d": "#163829",
+        "e": "#C8643C"
+      }
+    },
+    "createdAt": "2026-03-25"
+  },
+  {
+    "id": "p19",
+    "slug": "hardcover-journal",
+    "name": "Hardcover Journal",
+    "category": "stationery",
+    "price": 499,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.6,
+    "ratingCount": 156,
+    "stock": 44,
+    "shortDescription": "Lined pages in a cloth-bound cover.",
+    "description": "A cloth-bound journal with lined cream pages. The cover is stiff enough to write on your knee.",
+    "features": [
+      "192 lined pages",
+      "Cloth-bound hard cover",
+      "Numbered pages and index"
+    ],
+    "specs": {
+      "Size": "A5",
+      "Pages": "192",
+      "Paper": "90 gsm, lined"
+    },
+    "tags": [
+      "paper"
+    ],
+    "art": {
+      "kind": "notebook",
+      "colors": {
+        "bg": "#F5E8DE",
+        "a": "#C8643C",
+        "b": "#A64F2C",
+        "c": "#C8643C",
+        "d": "#8E4424",
+        "e": "#1F4D3A"
+      }
+    },
+    "createdAt": "2026-06-01"
+  },
+  {
+    "id": "p20",
+    "slug": "weekly-planner-pad",
+    "name": "Weekly Planner Pad",
+    "category": "stationery",
+    "price": 349,
+    "compareAtPrice": null,
+    "badge": "New",
+    "rating": 4.5,
+    "ratingCount": 127,
+    "stock": 29,
+    "shortDescription": "Fifty-two undated weeks on one desk pad.",
+    "description": "A tear-off pad with one week per sheet. It is undated, so you can start in any week and skip the ones you spend on holiday.",
+    "features": [
+      "52 undated sheets",
+      "Tear-off top binding",
+      "Space for three priorities a day"
+    ],
+    "specs": {
+      "Size": "A4 landscape",
+      "Sheets": "52",
+      "Paper": "120 gsm"
+    },
+    "tags": [
+      "paper",
+      "planning"
+    ],
+    "art": {
+      "kind": "planner",
+      "colors": {
+        "bg": "#EFEADC",
+        "a": "#FFFFFF",
+        "b": "#C9C1AC",
+        "c": "#FFFFFF",
+        "d": "#1F4D3A",
+        "e": "#C8643C"
+      }
+    },
+    "createdAt": "2026-11-08"
+  },
+  {
+    "id": "p21",
+    "slug": "gel-pen-set-of-3",
+    "name": "Gel Pen Set of 3",
+    "category": "stationery",
+    "price": 299,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.4,
+    "ratingCount": 98,
+    "stock": 52,
+    "shortDescription": "Smooth 0.5 mm pens in three inks.",
+    "description": "Three refillable gel pens in forest green, terracotta and black. The 0.5 mm tip writes cleanly on our notebook paper without bleeding.",
+    "features": [
+      "0.5 mm tip",
+      "Refillable",
+      "Three ink colours"
+    ],
+    "specs": {
+      "Tip": "0.5 mm",
+      "Ink": "Gel, quick-dry",
+      "Pack": "3 pens"
+    },
+    "tags": [
+      "pens"
+    ],
+    "art": {
+      "kind": "pen-set",
+      "colors": {
+        "bg": "#E8EDE9",
+        "a": "#DAD3C3",
+        "b": "#1F4D3A",
+        "c": "#2B2F2D",
+        "d": "#2B2F2D",
+        "e": "#C8643C"
+      }
+    },
+    "createdAt": "2026-07-14"
+  },
+  {
+    "id": "p22",
+    "slug": "stoneware-mug",
+    "name": "Stoneware Mug",
+    "category": "mugs-bottles",
+    "price": 449,
+    "compareAtPrice": null,
+    "badge": null,
+    "rating": 4.7,
+    "ratingCount": 231,
+    "stock": 36,
+    "shortDescription": "A heavy mug that keeps tea warm.",
+    "description": "A thick-walled stoneware mug with a forest green band. It holds heat well and is comfortable to wrap your hands around.",
+    "features": [
+      "350 ml",
+      "Dishwasher and microwave safe",
+      "Hand-glazed band"
+    ],
+    "specs": {
+      "Capacity": "350 ml",
+      "Material": "Stoneware",
+      "Care": "Dishwasher safe"
+    },
+    "tags": [
+      "drinkware"
+    ],
+    "art": {
+      "kind": "mug",
+      "colors": {
+        "bg": "#D5E0D4",
+        "a": "#F7F3EA",
+        "b": "#1F4D3A",
+        "c": "#F7F3EA",
+        "d": "#5F6B63",
+        "e": "#F7F3EA"
+      }
+    },
+    "createdAt": "2026-05-17"
+  },
+  {
+    "id": "p23",
+    "slug": "speckled-mug",
+    "name": "Speckled Mug",
+    "category": "mugs-bottles",
+    "price": 479,
+    "compareAtPrice": 549,
+    "badge": null,
+    "rating": 4.6,
+    "ratingCount": 84,
+    "stock": 5,
+    "shortDescription": "Warm speckled glaze, no two alike.",
+    "description": "A speckled sand glaze with a terracotta band. The speckles come from the clay, so every mug is slightly different.",
+    "features": [
+      "350 ml",
+      "Dishwasher safe",
+      "Every piece is slightly different"
+    ],
+    "specs": {
+      "Capacity": "350 ml",
+      "Material": "Stoneware",
+      "Care": "Dishwasher safe"
+    },
+    "tags": [
+      "drinkware"
+    ],
+    "art": {
+      "kind": "mug",
+      "colors": {
+        "bg": "#F4E8DE",
+        "a": "#E9C9A8",
+        "b": "#C8643C",
+        "c": "#E9C9A8",
+        "d": "#5F6B63",
+        "e": "#7A5236"
+      }
+    },
+    "createdAt": "2026-09-29"
+  },
+  {
+    "id": "p24",
+    "slug": "steel-water-bottle",
+    "name": "Steel Water Bottle",
+    "category": "mugs-bottles",
+    "price": 899,
+    "compareAtPrice": null,
+    "badge": "Bestseller",
+    "rating": 4.7,
+    "ratingCount": 176,
+    "stock": 23,
+    "shortDescription": "Keeps water cold for a full working day.",
+    "description": "A double-walled steel bottle that keeps drinks cold for 24 hours or hot for 12. The matte coating does not sweat on your desk.",
+    "features": [
+      "750 ml",
+      "Double-walled steel",
+      "Leak-proof screw cap"
+    ],
+    "specs": {
+      "Capacity": "750 ml",
+      "Material": "Stainless steel",
+      "Insulation": "24 h cold, 12 h hot"
+    },
+    "tags": [
+      "drinkware"
+    ],
+    "art": {
+      "kind": "bottle",
+      "colors": {
+        "bg": "#E4EBE7",
+        "a": "#1F4D3A",
+        "b": "#163829",
+        "c": "#1F4D3A",
+        "d": "#2B2F2D",
+        "e": "#F6F1E7"
+      }
+    },
+    "createdAt": "2026-08-19"
+  }
+]

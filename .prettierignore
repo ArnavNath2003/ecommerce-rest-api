@@ -1,0 +1,4 @@
+coverage/
+package-lock.json
+# Copied unchanged from the Leaf & Ledger design pack.
+src/data/
